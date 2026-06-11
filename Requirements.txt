@@ -1,0 +1,8 @@
+## Requirements
+
+* HTML, CSS, JavaScript project
+* Responsive design
+* Proper folder structure
+* index.html as main file
+* Clean and error-free code
+
